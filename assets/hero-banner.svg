@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0D0D0D"/>
+      <stop offset="50%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#16213e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#FF6D5A"/>
+      <stop offset="100%" style="stop-color:#FF4040"/>
+    </linearGradient>
+    <linearGradient id="gemini" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#4285F4"/>
+      <stop offset="33%" style="stop-color:#EA4335"/>
+      <stop offset="66%" style="stop-color:#FBBC05"/>
+      <stop offset="100%" style="stop-color:#34A853"/>
+    </linearGradient>
+    <linearGradient id="qdrant" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#DC244C"/>
+      <stop offset="100%" style="stop-color:#FF6B6B"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softglow">
+      <feGaussianBlur stdDeviation="8" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="400" fill="url(#bg)"/>
+
+  <!-- Subtle grid pattern -->
+  <g opacity="0.05" stroke="#ffffff" stroke-width="0.5">
+    <line x1="0" y1="50" x2="1200" y2="50"/>
+    <line x1="0" y1="100" x2="1200" y2="100"/>
+    <line x1="0" y1="150" x2="1200" y2="150"/>
+    <line x1="0" y1="200" x2="1200" y2="200"/>
+    <line x1="0" y1="250" x2="1200" y2="250"/>
+    <line x1="0" y1="300" x2="1200" y2="300"/>
+    <line x1="0" y1="350" x2="1200" y2="350"/>
+    <line x1="100" y1="0" x2="100" y2="400"/>
+    <line x1="200" y1="0" x2="200" y2="400"/>
+    <line x1="300" y1="0" x2="300" y2="400"/>
+    <line x1="400" y1="0" x2="400" y2="400"/>
+    <line x1="500" y1="0" x2="500" y2="400"/>
+    <line x1="600" y1="0" x2="600" y2="400"/>
+    <line x1="700" y1="0" x2="700" y2="400"/>
+    <line x1="800" y1="0" x2="800" y2="400"/>
+    <line x1="900" y1="0" x2="900" y2="400"/>
+    <line x1="1000" y1="0" x2="1000" y2="400"/>
+    <line x1="1100" y1="0" x2="1100" y2="400"/>
+  </g>
+
+  <!-- Decorative circles (nodes representation) -->
+  <circle cx="950" cy="80" r="45" fill="none" stroke="#FF6D5A" stroke-width="1.5" opacity="0.15"/>
+  <circle cx="950" cy="80" r="30" fill="none" stroke="#FF6D5A" stroke-width="1" opacity="0.25"/>
+  <circle cx="1050" cy="200" r="60" fill="none" stroke="#4285F4" stroke-width="1.5" opacity="0.12"/>
+  <circle cx="1050" cy="200" r="40" fill="none" stroke="#4285F4" stroke-width="1" opacity="0.2"/>
+  <circle cx="980" cy="320" r="35" fill="none" stroke="#34A853" stroke-width="1.5" opacity="0.15"/>
+
+  <!-- Flow lines (connecting the decorative elements) -->
+  <path d="M 950 125 Q 1000 160 1050 140" fill="none" stroke="#FF6D5A" stroke-width="1" opacity="0.2"/>
+  <path d="M 1050 260 Q 1020 290 980 285" fill="none" stroke="#4285F4" stroke-width="1" opacity="0.2"/>
+
+  <!-- Floating dots -->
+  <circle cx="870" cy="60" r="3" fill="#FF6D5A" opacity="0.4" filter="url(#glow)"/>
+  <circle cx="1130" cy="130" r="2" fill="#4285F4" opacity="0.3" filter="url(#glow)"/>
+  <circle cx="900" cy="250" r="2.5" fill="#FBBC05" opacity="0.3" filter="url(#glow)"/>
+  <circle cx="1100" cy="330" r="2" fill="#34A853" opacity="0.35" filter="url(#glow)"/>
+  <circle cx="850" cy="350" r="3" fill="#DC244C" opacity="0.3" filter="url(#glow)"/>
+
+  <!-- n8n logo mark -->
+  <g transform="translate(80, 55)">
+    <rect x="0" y="0" width="36" height="36" rx="8" fill="url(#accent)" filter="url(#glow)"/>
+    <text x="18" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="18" fill="#fff">n8n</text>
+  </g>
+
+  <!-- Main Title -->
+  <text x="80" y="145" font-family="'Segoe UI', Arial, sans-serif" font-weight="800" font-size="48" fill="#FFFFFF" letter-spacing="-1">
+    RAG FAQ Chatbot
+  </text>
+
+  <!-- Subtitle -->
+  <text x="80" y="185" font-family="'Segoe UI', Arial, sans-serif" font-weight="400" font-size="20" fill="#a0a0b8">
+    Retrieval-Augmented Generation with n8n + Gemini + Qdrant
+  </text>
+
+  <!-- Divider line -->
+  <rect x="80" y="205" width="120" height="3" rx="1.5" fill="url(#accent)"/>
+
+  <!-- Description -->
+  <text x="80" y="245" font-family="'Segoe UI', Arial, sans-serif" font-weight="300" font-size="15" fill="#8888a0">
+    Production-grade FAQ system that ingests knowledge from Google Docs,
+  </text>
+  <text x="80" y="268" font-family="'Segoe UI', Arial, sans-serif" font-weight="300" font-size="15" fill="#8888a0">
+    embeds it into a vector database, and answers questions with zero hallucination.
+  </text>
+
+  <!-- Tech badges -->
+  <!-- n8n badge -->
+  <g transform="translate(80, 300)">
+    <rect width="70" height="30" rx="15" fill="#FF6D5A" opacity="0.15"/>
+    <rect width="70" height="30" rx="15" fill="none" stroke="#FF6D5A" stroke-width="1" opacity="0.4"/>
+    <text x="35" y="20" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-weight="600" font-size="12" fill="#FF6D5A">n8n</text>
+  </g>
+  <!-- Gemini badge -->
+  <g transform="translate(165, 300)">
+    <rect width="90" height="30" rx="15" fill="#4285F4" opacity="0.15"/>
+    <rect width="90" height="30" rx="15" fill="none" stroke="#4285F4" stroke-width="1" opacity="0.4"/>
+    <text x="45" y="20" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-weight="600" font-size="12" fill="#4285F4">Gemini</text>
+  </g>
+  <!-- Qdrant badge -->
+  <g transform="translate(270, 300)">
+    <rect width="90" height="30" rx="15" fill="#DC244C" opacity="0.15"/>
+    <rect width="90" height="30" rx="15" fill="none" stroke="#DC244C" stroke-width="1" opacity="0.4"/>
+    <text x="45" y="20" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-weight="600" font-size="12" fill="#DC244C">Qdrant</text>
+  </g>
+  <!-- Google Docs badge -->
+  <g transform="translate(375, 300)">
+    <rect width="120" height="30" rx="15" fill="#34A853" opacity="0.15"/>
+    <rect width="120" height="30" rx="15" fill="none" stroke="#34A853" stroke-width="1" opacity="0.4"/>
+    <text x="60" y="20" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-weight="600" font-size="12" fill="#34A853">Google Docs</text>
+  </g>
+
+  <!-- Workflow mini diagram -->
+  <g transform="translate(780, 280)" opacity="0.6">
+    <!-- Mini nodes -->
+    <rect x="0" y="0" width="50" height="24" rx="4" fill="none" stroke="#FF6D5A" stroke-width="1.2"/>
+    <text x="25" y="16" text-anchor="middle" font-family="monospace" font-size="8" fill="#FF6D5A">DOC</text>
+
+    <line x1="50" y1="12" x2="75" y2="12" stroke="#555" stroke-width="1"/>
+    <polygon points="73,9 78,12 73,15" fill="#555"/>
+
+    <rect x="78" y="0" width="50" height="24" rx="4" fill="none" stroke="#4285F4" stroke-width="1.2"/>
+    <text x="103" y="16" text-anchor="middle" font-family="monospace" font-size="8" fill="#4285F4">EMBED</text>
+
+    <line x1="128" y1="12" x2="153" y2="12" stroke="#555" stroke-width="1"/>
+    <polygon points="151,9 156,12 151,15" fill="#555"/>
+
+    <rect x="156" y="0" width="50" height="24" rx="4" fill="none" stroke="#DC244C" stroke-width="1.2"/>
+    <text x="181" y="16" text-anchor="middle" font-family="monospace" font-size="8" fill="#DC244C">SEARCH</text>
+
+    <line x1="206" y1="12" x2="231" y2="12" stroke="#555" stroke-width="1"/>
+    <polygon points="229,9 234,12 229,15" fill="#555"/>
+
+    <rect x="234" y="0" width="50" height="24" rx="4" fill="none" stroke="#34A853" stroke-width="1.2"/>
+    <text x="259" y="16" text-anchor="middle" font-family="monospace" font-size="8" fill="#34A853">ANSWER</text>
+  </g>
+
+  <!-- Bottom border accent -->
+  <rect x="0" y="396" width="1200" height="4" fill="url(#accent)"/>
+</svg>
